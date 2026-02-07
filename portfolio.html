@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My AI Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto&display=swap" rel="stylesheet">
+
+<style>
+/* General body styles with AI-themed blue background */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    /* Deep AI blue background with subtle gradient and abstract lines pattern */
+    background: linear-gradient(135deg, #001f4d, #003366);
+    background-size: cover;
+    color: #e0e0e0;
+}
+
+/* Optional: small animated glowing particles or lines could be added later */
+
+header {
+    background: rgba(0, 45, 90, 0.85);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    position: relative;
+}
+
+nav {
+    margin-bottom: 20px;
+}
+
+a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+}
+
+a:hover {
+    background-color: white;
+    color: #00f0ff;
+    transform: scale(1.1);
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+}
+
+/* Sections with AI blue theme */
+section {
+    background-color: rgba(0, 120, 255, 0.85); /* AI blue */
+    padding: 40px;
+    margin: 25px 0;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0, 0, 128, 0.4);
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeInUp 1s forwards;
+}
+
+section:nth-child(odd){
+    animation-delay: 0.2s;
+}
+section:nth-child(even){
+    animation-delay: 0.4s;
+}
+
+h1, h2, h3 {
+    margin: 15px 0;
+}
+
+h2 {
+    color: #00f0ff; /* Cyan for AI vibe */
+    margin-bottom: 20px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    border: 1px solid #00bfff;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.5s, box-shadow 0.5s;
+    background-color: rgba(0, 60, 120, 0.7);
+}
+
+.project-card:hover {
+    transform: translateY(-10px) rotate(-1deg);
+    box-shadow: 0 0 25px #00f0ff;
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+footer {
+    background-color: rgba(0, 45, 90, 0.9);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+ul {
+    padding-left: 20px;
+}
+
+p, li {
+    line-height: 1.7;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#profile">Profile</a>
+        <a href="#projects">Projects</a>
+        <a href="#reference">Reference</a>
+        <a href="#contact">Contact</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <h1>🤖 WELCOME TO MY AI PORTFOLIO</h1>
+    <h3>Showcasing My Skills & Projects in AI & Web Development</h3>
+    <p>I build intelligent web solutions, solve complex SQL problems, and create interactive AI-powered interfaces.</p>
+</header>
+
+<div class="container">
+
+<section id="profile">
+    <h2>👩‍💻 Profile</h2>
+    <p>
+        I am a fresher passionate about AI, web development, and algorithm problem-solving. 
+        I design interactive, clean, and responsive AI-focused web interfaces.
+    </p>
+    <p>
+        <strong>Skills:</strong> HTML, CSS, JavaScript, SQL, Python, AI & ML Basics, Git & GitHub, Responsive Design, Problem Solving.
+    </p>
+    <p>
+        <strong>Objective:</strong> To develop innovative AI web applications and strengthen my coding and machine learning expertise while contributing to real-world projects.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>🚀 My Projects</h2>
+    <div class="projects">
+        <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1581091215360-4c8c7cfecc64?auto=format&fit=crop&w=600&q=80" alt="Portfolio Website">
+            <h3>AI Portfolio Website</h3>
+            <p>Professional portfolio using HTML, CSS, and JavaScript with modern AI-inspired design and animations for showcasing skills effectively.</p>
+        </div>
+
+        <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1605902711622-cfb43c443de3?auto=format&fit=crop&w=600&q=80" alt="SQL Employee Project">
+            <h3>SQL Employee Project</h3>
+            <p>Database project using MySQL with advanced queries and reports to manage employee information efficiently. AI-driven analytics ideas included.</p>
+        </div>
+
+        <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1581091012184-cbe6e1a4db61?auto=format&fit=crop&w=600&q=80" alt="LeetCode Practice">
+            <h3>LeetCode Practice</h3>
+            <p>Practiced 80+ algorithm and SQL problems on LeetCode. Focused on AI problem-solving patterns, data structures, and algorithms.</p>
+        </div>
+    </div>
+</section>
+
+<section id="reference">
+    <h2>📌 Reference Portfolio</h2>
+    <p>These portfolios inspired my design and development style:</p>
+    <ul>
+        <li><a href="https://github.com/">GitHub Portfolio Examples</a></li>
+        <li><a href="https://www.w3schools.com/howto/howto_website_portfolio.asp">W3Schools Templates</a></li>
+        <li><a href="https://codepen.io/">CodePen Projects</a></li>
+        <li><a href="https://dribbble.com/">Dribbble Designs</a></li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>📞 Contact Me</h2>
+    <p><strong>Email:</strong> megala712004@gmail.com</p>
+    <p><strong>WhatsApp / Telegram:</strong> 1234567892</p>
+    <p><strong>LinkedIn:</strong> <a href="https://linkedin.com" target="_blank">My LinkedIn</a></p>
+</section>
+
+<section id="about">
+    <h2>ℹ️ About</h2>
+    <p>
+        This portfolio uses a futuristic AI theme with a deep blue background and neon highlights.
+        It features interactive project cards, detailed skill descriptions, and AI & web development focus.
+    </p>
+    <p>
+        I continuously improve my AI and web development skills to create professional, innovative, and engaging applications.
+    </p>
+</section>
+
+</div>
+
+<footer>
+    <h3>THANK YOU FOR VISITING 🤖💙</h3>
+</footer>
+
+</body>
+</html>
+
+
+</body>
+</html>
+
+
+</body>
+</html>
+
+</body>
+</html>
+
+</body>
+</html>
